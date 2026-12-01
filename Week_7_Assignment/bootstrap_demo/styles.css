@@ -1,0 +1,193 @@
+/* AI Technology Hub */
+/* Custom website design - IT165 Assignment 5 */
+
+/* Website color palette */
+:root {
+--midnight: #10172a;
+--royal-purple: #30215e;
+--lavender: #c4b5fd;
+--soft-silver: #f5f5fa;
+--white: #ffffff;
+}
+
+/* General page styling */
+body {
+margin: 0;
+font-family: "Segoe UI", Arial, sans-serif;
+background-color: var(--soft-silver);
+color: var(--midnight);
+line-height: 1.7;
+}
+
+/* Navigation */
+.navbar {
+background-color: var(--midnight) !important;
+padding: 18px 0;
+}
+
+.navbar-brand {
+letter-spacing: 1px;
+}
+
+.nav-link {
+transition: color 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+color: var(--lavender);
+}
+
+/* Landing page welcome section */
+.ai-hero {
+background: linear-gradient(
+135deg,
+#10172a 0%,
+#30215e 55%,
+#6246a5 100%
+);
+min-height: 420px;
+display: flex;
+align-items: center;
+}
+
+.hero-label {
+color: var(--lavender);
+font-size: 13px;
+font-weight: 700;
+letter-spacing: 4px;
+}
+
+.ai-hero .lead {
+max-width: 700px;
+color: #e5e0f5;
+}
+
+/* AI platform cards */
+.platform-card {
+background-color: var(--white);
+border: 1px solid #e6e2f0;
+border-radius: 18px;
+box-shadow: 0 8px 24px rgba(16, 23, 42, 0.08);
+transition: transform 0.3s ease,
+box-shadow 0.3s ease;
+}
+
+.platform-card:hover {
+transform: translateY(-8px);
+box-shadow: 0 16px 32px rgba(48, 33, 94, 0.15);
+}
+
+/* Platform identification icons */
+.platform-icon {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+width: 65px;
+height: 65px;
+border-radius: 16px;
+color: var(--white);
+font-size: 23px;
+font-weight: 700;
+}
+
+.chatgpt-icon {
+background-color: #087f69;
+}
+
+.claude-icon {
+background-color: #b96142;
+}
+
+.gemini-icon {
+background-color: #4266cd;
+}
+
+/* Buttons */
+.btn {
+border-radius: 8px;
+font-weight: 600;
+padding: 10px 22px;
+}
+
+.btn-dark {
+background-color: var(--royal-purple);
+border-color: var(--royal-purple);
+}
+
+/* Responsible AI section */
+.ai-insight {
+background-color: #e9e4f5;
+}
+
+.ai-insight .lead {
+max-width: 750px;
+margin: 20px auto;
+}
+
+/* Comparison page styling */
+.comparison-header {
+background: linear-gradient(
+135deg,
+var(--midnight),
+var(--royal-purple)
+);
+color: var(--white);
+padding: 65px 0;
+}
+
+.comparison-table {
+background-color: var(--white);
+border-radius: 12px;
+}
+
+.comparison-table thead th {
+background-color: var(--royal-purple);
+color: var(--white);
+padding: 18px;
+}
+
+.comparison-table td {
+padding: 18px;
+vertical-align: middle;
+}
+
+/* Footer */
+footer {
+background-color: var(--midnight) !important;
+}
+
+footer small {
+color: #cbd5e1;
+}
+
+/* Mobile responsive design */
+@media (max-width: 768px) {
+.ai-hero {
+min-height: 350px;
+}
+
+.ai-hero h1 {
+font-size: 2.2rem;
+}
+
+.hero-label {
+letter-spacing: 2px;
+}
+
+.platform-card {
+margin-bottom: 10px;
+}
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+.platform-card,
+.nav-link {
+transition: none;
+}
+
+.platform-card:hover {
+transform: none;
+}
+}
+
